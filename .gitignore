@@ -1,0 +1,7 @@
+﻿dist/
+*.zip
+*.so
+*.apk
+*.data
+*.hki
+__pycache__/

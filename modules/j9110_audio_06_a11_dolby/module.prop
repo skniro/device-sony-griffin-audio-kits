@@ -1,0 +1,6 @@
+id=j9110_audio_06_a11_dolby
+name=J9110 Audio 06 - OEM A11 Dolby Fallback
+version=v0.1-20261120
+versionCode=1
+author=AI-assisted, OEM components only
+description=Systemless fallback: replace A14 Dolby apps with OEM A11 DaxUI+daxService; vendor DMS 1.0 untouched.

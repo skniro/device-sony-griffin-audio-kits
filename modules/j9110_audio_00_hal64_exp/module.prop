@@ -1,0 +1,6 @@
+id=j9110_audio_00_hal64_exp
+name=J9110 Audio 00 - Experimental 64-bit Audio HAL Service (CT72)
+version=v0.1-ct72-20261121
+versionCode=1
+author=AI-assisted, OEM components only
+description=Experimental systemless vendor overlay: replaces 32-bit /vendor/bin/hw/android.hardware.audio.service with CT72 64-bit android.hardware.audio.service_64. Uses existing J9110 /vendor/lib64/hw/* and /vendor/lib64/soundfx/*. Does not touch audio_effects.xml.

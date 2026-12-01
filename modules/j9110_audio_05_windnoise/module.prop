@@ -1,0 +1,6 @@
+id=j9110_audio_05_windnoise
+name=J9110 Audio 05 - DE72 Intelligent Wind Noise (DNNR)
+version=v0.1-20261120
+versionCode=1
+author=AI-assisted, OEM components only
+description=Systemless vendor overlay: DE72 DNNR wind-noise effect + data, plus 64-bit ZNR. Most likely to work.

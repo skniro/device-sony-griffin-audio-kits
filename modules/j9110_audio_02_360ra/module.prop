@@ -1,0 +1,6 @@
+id=j9110_audio_02_360ra
+name=J9110 Audio 02 - DE72 360RA Spatializer (experimental)
+version=v0.1-20261120
+versionCode=1
+author=AI-assisted, OEM components only
+description=Systemless vendor overlay: 360RA spatializer/XTC/iVpt libs + spatializer effect. Existing A14 360RA apps are unchanged.
